@@ -112,7 +112,7 @@ function App() {
       <nav className="navbar">
         <div className="nav-container">
           <div className="nav-logo" onClick={() => navigateTo('home')}>
-            Rakhi<span>Store</span>
+            Rakhii<span>Store</span>
           </div>
           
           <div className={`nav-links ${isMenuOpen ? 'active' : ''}`}>
@@ -289,14 +289,14 @@ function App() {
       <footer className="footer">
         <div className="footer-container">
           <div className="footer-logo" onClick={() => navigateTo('home')}>
-            Rakhi<span>Store</span>
+            Rakhii<span>Store</span>
           </div>
           <p className="footer-tagline">Celebrating bonds of love and protection with our elegant, handcrafted Rakhis.</p>
           <div className="footer-contact-info">
-            <p>📞 +91 78160 14913 | ✉️ support@rakhistore.com</p>
+            <p>📞 +91 78160 14913</p>
           </div>
           <div className="footer-bottom">
-            <p>&copy; 2026 RakhiStore. All Rights Reserved.</p>
+            <p>&copy; 2026 RakhiiStore. All Rights Reserved.</p>
           </div>
         </div>
       </footer>
